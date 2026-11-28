@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <title>Home | Fluffy Paws | Your Pet's New Favorite Store</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/favicon.png" type="images/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="header_container">
+
+        <input
+            class="nav-toggle"
+            type="checkbox"
+            id="nav-toggle"
+        >
+
+        <label
+            class="burger"
+            for="nav-toggle"
+            aria-label="Open or close menu"
+        >
+            <span></span>
+        </label>
+
+        <div class="header_left">
+
+            <div class="header_logo">
+                <img src="images/logo.svg" alt="logo">
+            </div>
+
+            <ul class="header_nav">
+                <li class="dog_link">
+                    <a href="#">Dog</a>
+                    <button class="arrow-btn">
+                        <img class="menu-arrow" src="images/arrow-down.svg" alt="">
+                    </button>
+                </li>
+
+                <li class="cat_link">
+                    <a href="#">Cat</a>
+                    <button class="arrow-btn">
+                        <img class="menu-arrow" src="images/arrow-down.svg" alt="">
+                    </button>
+                </li>
+
+                <li class="other_link">
+                    <a href="#">Other Animals</a>
+                    <button class="arrow-btn">
+                        <img class="menu-arrow" src="images/arrow-down.svg" alt="">
+                    </button>
+                </li>
+
+                <li class="pharmacy_link">
+                    <a href="#">Pharmacy</a>
+                    <button class="arrow-btn">
+                        <img class="menu-arrow" src="images/arrow-down.svg" alt="">
+                    </button>
+                </li>
+
+                <li class="services_link">
+                    <a href="#">Services</a>
+                    <button class="arrow-btn">
+                        <img class="menu-arrow" src="images/arrow-down.svg" alt="">
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="header_icons">
+            <img src="images/search.svg" alt="Search">
+            <img src="images/profile.svg" alt="Profile">
+            <img src="images/cart.svg" alt="Cart">
+        </div>
+        
+
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <section class="shop"> 
+            <h1>Your Pet's New Favorite Store!</h1>
+            <p class="shop__description">At Fluffy Paws, 
+                we've gathered everything you need for your pets—from high-quality 
+                food and treats to toys, accessories, and grooming products.</p>
+            <button>Shop Now</button>   
+        </section>
+
+        <section class="categories">
+            <h2>Who are you shopping for?</h2>
+
+            <div class="categories__row">
+                <div class="categories__list">
+                    <a href="#dog" class="category-card">
+                        <img src="images/dogCard.jpg" alt="Dog" class="category-card__image" loading="lazy">
+                        <p class="category-card__name">Dog</p>
+                    </a>
+
+                    <a href="#cat" class="category-card">
+                        <img src="images/catCard.jpg" alt="Cat" class="category-card__image" loading="lazy">
+                        <p class="category-card__name">Cat</p>
+                    </a>
+
+                    <a href="#fish" class="category-card">
+                        <img src="images/fishCard.jpg" alt="Fish" class="category-card__image" loading="lazy">
+                        <p class="category-card__name">Fish</p>
+                    </a>
+
+                    <a href="#bird" class="category-card">
+                        <img src="images/petBirdCard.jpg" alt="Bird" class="category-card__image" loading="lazy">
+                        <p class="category-card__name">Pet Bird</p>
+                    </a>
+
+                    <a href="#reptile" class="category-card">
+                        <img src="images/reptileCard.jpg" alt="Reptile" class="category-card__image" loading="lazy">
+                        <p class="category-card__name">Reptile</p>
+                    </a>
+
+                    <a href="#wildlife" class="category-card">
+                        <img src="images/wildlifeCard.jpg" alt="Wildlife" class="category-card__image" loading="lazy">
+                        <p class="category-card__name">Wildlife</p>
+                    </a>
+
+
+                </div>
+
+                <button class="categories__arrow" type="button">
+                    <img src="images/arrow-right.svg" alt="Next">
+                </button>
+            </div>
+        </section>
+
+        <section class="promo">
+            <img src="images/banner.jpg" alt="Buy 1, Get 1!"loading="lazy">
+        </section>
+
+        <section class="popular popular-dog">
+            <h2 class="popular__title">Popular Dog Categories</h2>
+            <p class="popular__link">Shop All Categories</p>
+
+            <div class="popular__list">
+
+                <article class="popular-card">
+                    <div class="popular-card__image">
+                        <img src="images/dogFood-Card.jpg" alt="Dog Food" loading="lazy">
+                    </div>
+                    <p class="popular-card__name">Dog Food</p>
+                </article>
+
+                <article class="popular-card">
+                    <div class="popular-card__image">
+                        <img src="images/dogSupl-Card.jpg" alt="Dog Supplements" loading="lazy">
+                    </div>
+                    <p class="popular-card__name">Dog Supplements</p>
+                </article>
+
+                <article class="popular-card">
+                    <div class="popular-card__image">
+                        <img src="images/dogTreats-Card.jpg" alt="Dog Treats" loading="lazy">
+                    </div>
+                    <p class="popular-card__name">Dog Treats</p>
+                </article>
+
+                <article class="popular-card">
+                    <div class="popular-card__image">
+                        <img src="images/dogToys-Card.jpg" alt="Dog Toys" loading="lazy">
+                    </div>
+                    <p class="popular-card__name">Dog Toys</p>
+                </article>
+
+                <article class="popular-card">
+                    <div class="popular-card__image">
+                        <img src="images/dogBeds-Card.jpg" alt="Dog Beds" loading="lazy">
+                    </div>
+                    <p class="popular-card__name">Dog Beds</p>
+                </article>
+
+                <a href="#" class="popular__button">
+                    Shop All Categories
+                </a>
+
+
+            </div>
+        </section>
+
+        <section class="popular popular-cat">
+            <h2 class="popular__title">Popular Cat Categories</h2>
+            <p class="popular__link">Shop All Categories</p>
+
+            <div class="popular__list">
+                <article class="popular-card">
+                    <div class="popular-card__image">
+                        <img src="images/catFood-Card.jpg" alt="Cat Food" loading="lazy">
+                    </div>
+                    <p class="popular-card__name">Cat Food</p>
+                </article>
+
+                <article class="popular-card">
+                    <div class="popular-card__image">
+                        <img src="images/catToys-Card.jpg" alt="Cat Toys" loading="lazy">
+                    </div>
+                    <p class="popular-card__name">Cat Toys</p>
+                </article>
+
+                <article class="popular-card">
+                    <div class="popular-card__image">
+                        <img src="images/catTreats-Card.jpg" alt="Cat Treats" loading="lazy">
+                    </div>
+                    <p class="popular-card__name">Cat Treats</p>
+                </article>
+
+                <article class="popular-card">
+                    <div class="popular-card__image">
+                        <img src="images/catFleaTick-Card.jpg" alt="Cat Flea and Tick" loading="lazy">
+                    </div>
+                    <p class="popular-card__name">Cat Flea and Tick</p>
+                </article>
+
+                <article class="popular-card">
+                    <div class="popular-card__image">
+                        <img src="images/catLitter-Card.jpg" alt="Cat Litter" loading="lazy">
+                    </div>
+                    <p class="popular-card__name">Cat Litter</p>
+                </article>
+
+                <a href="#" class="popular__button">
+                    Shop All Categories
+                </a>
+
+
+            </div>
+        </section>
+
+        <section class="articles">
+
+            <div class="articles__header">
+                <h2>Articles</h2>
+                <p>Discover new information</p>
+            </div>
+        
+            <div class="articles__row">
+
+             <article class="article-card">
+                    <div class="article-card-img">
+                        <img src="images/article1.jpg" alt="Dog Turkey" loading="lazy">
+                    </div>
+
+                    <div class="article-card-content">
+                        <h3>Can Dogs Eat Turkey?</h3>
+                        <p>Find out how to safely prepare their feast.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card-img">
+                        <img src="images/article2.jpg" alt="Cat Special Day" loading="lazy">
+                    </div>
+
+                    <div class="article-card-content">
+                        <h3>How to Make Your Cat’s Day Special</h3>
+                        <p>Little routines that turn every day into playtime for your feline friend.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card-img">
+                        <img src="images/article3.jpg" alt="Sign Dog Loves You" loading="lazy">
+                    </div>
+
+                    <div class="article-card-content">
+                        <h3>5 Signs Your Dog Truly Loves You</h3>
+                        <p>From tail wags to eye contact — find out how dogs show affection.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card-img">
+                        <img src="images/article4.jpg" alt="Cat's Mood" loading="lazy">
+                    </div>
+
+                    <div class="article-card-content">
+                        <h3>Understanding Your Cat’s Mood</h3>
+                        <p>Learn what your cat’s body language really means.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </article>
+
+
+
+            </div>
+        </section>
+
+        <section class="real-animals">
+
+            <div class="text-upper">
+                <img src="images/illustration.webp" alt="Illustration with cat and dog" class="text-upper__img" loading="lazy">
+
+                <h2 class="text-upper__title">Real animals really love Fable</h2>
+
+                <p class="text-upper__subtitle">Follow along on Instagram, TikTok, Facebook, and Pinterest #AdorablePets</p>
+            </div>
+
+
+            <div class="real-layout">
+                <div class="real-left">
+                    <div class="real-row">
+                        <div class="photo">
+                            <img src="images/2dogs.jpg" alt="Dogs running" loading="lazy">
+                        </div>
+
+                        <div class="photo">
+                            <img src="images/happy_dog.jpg" alt="Dog happy" loading="lazy">
+                        </div>
+                    </div>
+
+
+                    <div class="real-row">
+                        <div class="photo">
+                            <img src="images/1fish.jpg" alt="Fish in aquarium" loading="lazy">
+                        </div>
+
+                        <div class="photo">
+                            <img src="images/2birds.jpg" alt="Birds at home" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="real-right">
+                        <img src="images/2cats.jpg" alt="2 Cats on a tree" loading="lazy">
+                </div>
+
+
+            </div>
+
+            <button class="real-animals__button" type="button">
+                See more real animals
+            </button>
+        </section>
+
+        <section class="image-banner">
+            <div class="banner-content">
+                <h2>Everything for Your Happy Pet</h2>
+                <p>Find your pet's favorite products all in one place.</p>
+                <a href="#" class="banner-button">Explore Products</a>
+            </div>
+        </section>
+
+        <section class="video-banner">
+            <video class="video-banner__background"
+                   autoplay
+                   muted
+                   loop
+                   playsinline
+                   poster="images/dogVideo.webp">
+                <source src="video/dog.mp4" type="video/mp4">
+            </video>
+
+            <div class="banner-content">
+                <h2>More Joy for Your Furry Friends</h2>
+                <p>Everything they need for comfort, care, and play.</p>
+                <a href="#" class="banner-button">Shop Now</a>
+            </div>
+        </section>
+
+
+        <div class="contact-delivery-layout">
+            <section class="contact-section">
+            <h2>Contact Us</h2>
+            <p>Have a question? Send us a message!</p>
+
+            
+            <form action="https://formspree.io/f/mdegvdyr" method="POST">
+                <fieldset>
+                    <legend>Contact Information</legend>
+
+                    <label for="name">Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        minlength="2"
+                        maxlength="50"
+                        required
+                    >
+
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required
+                    >
+
+                    <label for="phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        pattern="[0-9+\-\s()]{7,20}"
+                        title="Enter a valid phone number"
+                    >
+
+                    <label for="subject">Subject</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Choose a subject</option>
+                        <option value="order">Order Question</option>
+                        <option value="product">Product Information</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <p>Preferred Contact Method</p>
+
+                    <label>
+                        <input type="radio" name="contact-method" value="email" required>
+                        Email
+                    </label>
+
+                    <label>
+                        <input type="radio" name="contact-method" value="phone">
+                        Phone
+                    </label>
+
+                    <label for="message">Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        minlength="10"
+                        maxlength="500"
+                        required
+                    ></textarea>
+
+                    <label>
+                        <input type="checkbox" name="privacy" required>
+                        I agree to the Privacy Policy
+                    </label>
+
+                    <button type="submit">Send Message</button>
+                </fieldset>
+            </form>
+        </section>
+
+        
+        <section class="delivery-section">
+            <h2>Delivery Information</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <caption>Available Delivery Options</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Delivery Type</th>
+                            <th scope="col">Estimated Time</th>
+                            <th scope="col">Price</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Standard Delivery</td>
+                            <td>3–5 days</td>
+                            <td>$5</td>
+                        </tr>
+
+                        <tr>
+                            <td>Express Delivery</td>
+                            <td>1–2 days</td>
+                            <td>$10</td>
+                        </tr>
+
+                        <tr>
+                            <td>Store Pickup</td>
+                            <td>Same day</td>
+                            <td>Free</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+            
+    </div>
+
+        
+        
+    <section class="products">
+            <div class="products__header">
+                <h2>Choose Your Pet Care Set</h2>
+                <p>Everything your pet needs in one package</p>
+            </div>
+
+            <div class="products__list">
+
+                <article class="product-card">
+                    <div class="product-card__image">
+                        <img src="images/basic.webp" alt="Basic pet care set">
+                    </div>
+
+                    <h3>Basic</h3>
+                    <p class="product-card__price">$29.99</p>
+
+                    <ul class="product-card__features">
+                        <li>Daily pet food</li>
+                        <li>Feeding bowl</li>
+                        <li>Basic accessories</li>
+                    </ul>
+
+                    <button class="product-card__button" type="button">
+                        Choose Set
+                    </button>
+                </article>
+
+                <article class="product-card product-card--popular">
+                    <span class="product-card__badge">Popular</span>
+
+                    <div class="product-card__image">
+                        <img src="images/comfort.webp" alt="Comfort pet care set">
+                    </div>
+
+                    <h3>Comfort</h3>
+                    <p class="product-card__price">$59.99</p>
+
+                    <ul class="product-card__features">
+                        <li>Premium pet food</li>
+                        <li>Feeding and water bowls</li>
+                        <li>Grooming accessories</li>
+                        <li>Toys and treats</li>
+                    </ul>
+
+                    <button class="product-card__button" type="button">
+                        Choose Set
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__image">
+                        <img src="images/premium.webp" alt="Premium pet care set">
+                    </div>
+
+                    <h3>Premium</h3>
+                    <p class="product-card__price">$99.99</p>
+
+                    <ul class="product-card__features">
+                        <li>Complete pet food set</li>
+                        <li>Premium grooming kit</li>
+                        <li>Accessories and toys</li>
+                        <li>Additional care products</li>
+                    </ul>
+
+                    <button class="product-card__button" type="button">
+                        Choose Set
+                    </button>
+                        </article>
+
+                    </div>
+
+        </section>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-top">
+
+            <div class="footer-logo">
+                <img src="images/logo.svg" alt="Fluffy Paws">
+            </div>
+
+            <div class="footer-column">
+                <h4>Products</h4>
+                <a href="#">Shop All</a>
+                <a href="#">Give A Gift</a>
+                <a href="#">Bundle &amp; Save</a>
+                <a href="#">Pet Gear Quiz</a>
+                <a href="#">Give $25, Get $25</a>
+                <a href="#">Blog</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Support</h4>
+                <a href="#">FAQs</a>
+                <a href="#">Returns &amp; Exchanges</a>
+                <a href="#">Reviews</a>
+                <a href="#">Corporate Gifting</a>
+                <a href="#">Email us: help@fluffypets.com</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Company</h4>
+                <a href="#">Our Story</a>
+                <a href="#">Careers</a>
+                <a href="#">Be an Affiliate</a>
+                <a href="#">Sign our Animal Rights Petition</a>
+            </div>
+
+        </div>
+
+        <div class="footer-social">
+            <img src="images/facebook.svg" alt="Facebook">
+            <img src="images/twitter.svg" alt="Twitter">
+            <img src="images/insta.svg" alt="Instagram">
+            <img src="images/pin.svg" alt="Pinterest">
+            <img src="images/yt.svg" alt="YouTube">
+
+            <div class="footer-apps">
+                <img src="images/google play.svg" alt="Get it on Google Play">
+                <img src="images/app store.svg" alt="Download on the App Store">
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026, Fluffy Paws, Inc.</p>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Credits</a>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
